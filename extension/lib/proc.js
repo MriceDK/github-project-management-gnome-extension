@@ -8,6 +8,7 @@ Gio._promisify(Gio.Subprocess.prototype, 'communicate_utf8_async');
 const pick = (value, fallback) => (value.startsWith('@') ? fallback : value);
 export const GH = pick('@gh@', 'gh');
 export const GIT = pick('@git@', 'git');
+export const SSH = pick('@ssh@', 'ssh');
 
 /**
  * Runs a command and returns its trimmed output. Never throws: a missing binary,

@@ -623,8 +623,10 @@ class GhTrayIndicator extends PanelMenu.Button {
         const folder = this._settings.get_string('repo-folder');
         this._folderItem.visible = !!folder;
         if (folder) {
-            const branch = this._folder?.branch ? ` (${this._folder.branch})` : '';
-            this._folderItem.label.text = `Forget repo folder ${GLib.path_get_basename(folder)}${branch}`;
+            const clip = (t, n) => t.length > n ? `${t.slice(0, n - 1)}…` : t;
+            const branch = this._folder?.branch ? ` (${clip(this._folder.branch, 24)})` : '';
+            const label = [GLib.path_get_basename(folder), branch].filter(Boolean).join(' ');
+            this._folderItem.label.text = `Forget repo folder ${clip(label, 24)}`;
         }
     }
 

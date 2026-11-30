@@ -4,6 +4,7 @@
   glib,
   gh,
   git,
+  openssh,
 }:
 
 let
@@ -24,7 +25,8 @@ stdenvNoCC.mkDerivation {
   postPatch = ''
     substituteInPlace lib/proc.js \
       --replace-fail "'@gh@'" "'${lib.getExe gh}'" \
-      --replace-fail "'@git@'" "'${lib.getExe git}'"
+      --replace-fail "'@git@'" "'${lib.getExe git}'" \
+      --replace-fail "'@ssh@'" "'${lib.getExe' openssh "ssh"}'"
   '';
 
   buildPhase = ''
