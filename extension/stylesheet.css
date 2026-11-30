@@ -1,0 +1,97 @@
+/* Top bar */
+.ghtray-panel { spacing: 6px; }
+.ghtray-panel-faces { spacing: 2px; }
+.ghtray-panel-warning { color: #f85149; }
+.ghtray-dot { margin-right: 8px; }
+.ghtray-panel .ghtray-dot { margin-right: 0; }
+
+/* Dropdown */
+.ghtray-popup { width: 380px; padding: 8px 12px 4px 12px; spacing: 2px; }
+
+.ghtray-header { spacing: 6px; }
+.ghtray-title .ghtray-label { font-size: 1.15em; }
+.ghtray-small { font-size: 0.85em; }
+.ghtray-bold { font-weight: bold; }
+.ghtray-error { padding: 4px 0; }
+.ghtray-right { padding-left: 10px; }
+
+.ghtray-row { padding: 3px 6px; border-radius: 6px; }
+.ghtray-row-child { padding-left: 14px; }
+.ghtray-child-arrow { padding-right: 6px; }
+.ghtray-link:hover, .ghtray-link:focus { background-color: rgba(127, 127, 127, 0.16); }
+
+.ghtray-icon-button { padding: 6px; border-radius: 99px; }
+.ghtray-icon-button:hover, .ghtray-icon-button:focus { background-color: rgba(127, 127, 127, 0.16); }
+
+.ghtray-divider { height: 1px; background-color: rgba(127, 127, 127, 0.25); margin: 10px 0 6px 0; }
+
+.ghtray-pill { font-size: 0.85em; padding: 2px 8px; border-radius: 99px; }
+
+/* Faces */
+.ghtray-faces { padding: 10px 0 8px 0; spacing: 6px; }
+.ghtray-faces-row { spacing: 6px; }
+.ghtray-face-button { padding: 3px; border-radius: 99px; border: 2px solid transparent; }
+.ghtray-face-button:hover, .ghtray-face-button:focus { background-color: rgba(127, 127, 127, 0.16); }
+.ghtray-face-button:checked { border-color: rgba(127, 127, 127, 0.6); }
+.ghtray-face-dot { border: 2px solid rgba(0, 0, 0, 0.35); }
+
+/* Hover card */
+.ghtray-card { background-color: rgba(127, 127, 127, 0.12); border-radius: 12px; padding: 8px 6px; margin-bottom: 6px; spacing: 1px; }
+.ghtray-card-head { padding-right: 6px; }
+.ghtray-card-title { margin-top: 4px; }
+.ghtray-card .ghtray-label.ghtray-small,
+.ghtray-card > .ghtray-label { padding: 0 6px; }
+.ghtray-card-pr { margin-top: 4px; }
+.ghtray-card-section { margin-top: 8px; }
+
+/* Top-bar extras */
+.ghtray-badge { font-size: 0.75em; font-weight: bold; color: #ffffff; padding: 0 5px; border-radius: 99px; min-width: 8px; }
+.ghtray-panel-dnd { icon-size: 14px; opacity: 0.8; }
+
+/* Tabs */
+.ghtray-tabs { spacing: 4px; padding: 8px 0 4px 0; }
+.ghtray-tab { padding: 5px 8px; border-radius: 8px; font-size: 0.9em; }
+.ghtray-tab:hover, .ghtray-tab:focus { background-color: rgba(127, 127, 127, 0.16); }
+.ghtray-tab:checked { background-color: rgba(127, 127, 127, 0.28); font-weight: bold; }
+
+/* Section headings */
+.ghtray-section-head { padding: 2px 6px 2px 6px; spacing: 6px; }
+.ghtray-section-head .ghtray-label { font-weight: bold; }
+
+/* Overview */
+.ghtray-stats { spacing: 6px; padding: 4px 0 6px 0; }
+.ghtray-stat { background-color: rgba(127, 127, 127, 0.12); border-radius: 10px; padding: 6px 4px; }
+.ghtray-stat-value { font-size: 1.4em; font-weight: bold; }
+.ghtray-segments { spacing: 2px; height: 8px; margin: 4px 0 6px 0; }
+.ghtray-segment { height: 8px; border-radius: 3px; }
+
+/* Milestones */
+.ghtray-ms-card { background-color: rgba(127, 127, 127, 0.12); border-radius: 10px; padding: 6px 8px; margin: 2px 0 4px 0; spacing: 2px; }
+.ghtray-ms-card.ghtray-link:hover, .ghtray-ms-card.ghtray-link:focus { background-color: rgba(127, 127, 127, 0.22); }
+.ghtray-ms-inner { spacing: 2px; }
+.ghtray-ms-group { padding: 6px 6px 2px 6px; }
+.ghtray-ms-nav { spacing: 4px; padding-bottom: 2px; }
+.ghtray-ms-body { spacing: 2px; padding-right: 2px; }
+.ghtray-ms-desc { padding: 2px 6px 4px 6px; }
+
+/* Compact density */
+.ghtray-compact.ghtray-popup { padding: 4px 8px 2px 8px; spacing: 0; }
+.ghtray-compact .ghtray-row { padding: 1px 6px; }
+.ghtray-compact .ghtray-faces { padding: 6px 0 4px 0; spacing: 3px; }
+.ghtray-compact .ghtray-faces-row { spacing: 3px; }
+.ghtray-compact .ghtray-face-button { padding: 1px; }
+.ghtray-compact .ghtray-card { padding: 4px 4px; border-radius: 8px; }
+.ghtray-compact .ghtray-divider { margin: 6px 0 3px 0; }
+.ghtray-compact .ghtray-tabs { padding: 4px 0 2px 0; }
+.ghtray-compact .ghtray-tab { padding: 3px 6px; }
+.ghtray-compact .ghtray-stat { padding: 3px 4px; }
+.ghtray-compact .ghtray-stat-value { font-size: 1.15em; }
+
+/* Full text of a cut-off label */
+.ghtray-tooltip {
+    background-color: rgba(30, 30, 30, 0.96);
+    color: #f0f0f0;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 0.9em;
+}

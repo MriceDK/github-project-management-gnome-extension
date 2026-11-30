@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ghtray" path="/org/gnome/shell/extensions/ghtray/">
+    <key name="views" type="s">
+      <default>'[]'</default>
+      <summary>Saved views (JSON)</summary>
+      <description>A JSON array of views. Each view has a name, an optional gh account, an optional project board and a list of repositories.</description>
+    </key>
+    <key name="active-view" type="s">
+      <default>''</default>
+      <summary>Name of the view that is shown</summary>
+    </key>
+    <key name="repo-folder" type="s">
+      <default>''</default>
+      <summary>Local clone whose repository and current branch are added to the active view</summary>
+    </key>
+    <key name="poll-minutes" type="i">
+      <range min="1" max="1440"/>
+      <default>3</default>
+      <summary>Minutes between two full refreshes</summary>
+    </key>
+    <key name="panel-faces" type="i">
+      <range min="0" max="8"/>
+      <default>4</default>
+      <summary>Number of faces shown in the top bar</summary>
+    </key>
+    <key name="notify-main-failed" type="b">
+      <default>true</default>
+      <summary>Notify when the checks on the default branch fail</summary>
+    </key>
+    <key name="notify-review-requested" type="b">
+      <default>true</default>
+      <summary>Notify when someone asks for your review</summary>
+    </key>
+    <key name="notify-main-fixed" type="b">
+      <default>false</default>
+      <summary>Notify when the default branch is green again after failing</summary>
+    </key>
+    <key name="notify-assigned" type="b">
+      <default>true</default>
+      <summary>Notify when an issue or pull request is assigned to you</summary>
+    </key>
+    <key name="notify-my-pr-review" type="b">
+      <default>true</default>
+      <summary>Notify when your pull request is approved or gets changes requested</summary>
+    </key>
+    <key name="notify-my-pr-checks" type="b">
+      <default>true</default>
+      <summary>Notify when the checks on your pull request fail</summary>
+    </key>
+    <key name="dnd-until" type="x">
+      <default>0</default>
+      <summary>Do not disturb</summary>
+      <description>0 = off, -1 = on until turned off, otherwise a Unix time (seconds) when it ends.</description>
+    </key>
+
+    <!-- Appearance -->
+    <key name="panel-style" type="s">
+      <choices>
+        <choice value="faces"/>
+        <choice value="compact"/>
+        <choice value="text"/>
+        <choice value="minimal"/>
+      </choices>
+      <default>'faces'</default>
+      <summary>How the top-bar button looks</summary>
+    </key>
+    <key name="panel-review-badge" type="b">
+      <default>true</default>
+      <summary>Show the number of reviews waiting for you in the top bar</summary>
+    </key>
+    <key name="color-scheme" type="s">
+      <choices>
+        <choice value="github"/>
+        <choice value="pastel"/>
+        <choice value="colorblind"/>
+        <choice value="muted"/>
+      </choices>
+      <default>'github'</default>
+      <summary>Colours for statuses and checks</summary>
+    </key>
+    <key name="popup-layout" type="s">
+      <choices>
+        <choice value="tabs"/>
+        <choice value="list"/>
+      </choices>
+      <default>'tabs'</default>
+      <summary>Dropdown layout: tabs, or all sections below each other</summary>
+    </key>
+    <key name="popup-density" type="s">
+      <choices>
+        <choice value="comfortable"/>
+        <choice value="compact"/>
+      </choices>
+      <default>'comfortable'</default>
+      <summary>Spacing in the dropdown</summary>
+    </key>
+    <key name="popup-width" type="i">
+      <range min="320" max="640"/>
+      <default>380</default>
+      <summary>Width of the dropdown in pixels</summary>
+    </key>
+    <key name="show-my-work" type="b">
+      <default>true</default>
+      <summary>Show the "My work" section</summary>
+    </key>
+    <key name="show-team" type="b">
+      <default>true</default>
+      <summary>Show the team (faces and their work)</summary>
+    </key>
+    <key name="show-reviews" type="b">
+      <default>true</default>
+      <summary>Show pull requests waiting for your review</summary>
+    </key>
+    <key name="show-overview" type="b">
+      <default>true</default>
+      <summary>Show the project overview (board columns, PR and issue counts)</summary>
+    </key>
+    <key name="show-ci" type="b">
+      <default>true</default>
+      <summary>Show the CI/CD section</summary>
+    </key>
+    <key name="show-milestones" type="b">
+      <default>true</default>
+      <summary>Show open milestones (due now, upcoming, progress and commits)</summary>
+    </key>
+    <key name="my-work-scope" type="s">
+      <choices>
+        <choice value="view"/>
+        <choice value="all"/>
+      </choices>
+      <default>'view'</default>
+      <summary>"My work" shows items from this view's repositories (or board owner), or from all of GitHub</summary>
+    </key>
+  </schema>
+</schemalist>
